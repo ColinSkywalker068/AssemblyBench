@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+.venv-*/
+.env
+.env.*
+.codex/
+auth.json
+profile.json
+/local/
+build/
+dist/

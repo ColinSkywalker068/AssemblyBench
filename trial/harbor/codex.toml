@@ -1,0 +1,10 @@
+[features]
+apps = false
+plugins = false
+remote_plugin = false
+tool_suggest = false
+image_generation = false
+skill_mcp_dependency_install = false
+
+[apps._default]
+enabled = false

@@ -1,0 +1,11 @@
+**
+!client-requirements.txt
+!efe_mcp/
+efe_mcp/**
+!efe_mcp/manifest.json
+!geometry/
+geometry/**
+!geometry/graph.json
+!geometry/meshes/
+geometry/meshes/**
+!geometry/meshes/piece_*.obj

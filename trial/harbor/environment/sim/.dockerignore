@@ -1,0 +1,12 @@
+**
+!assemblybench/
+!assemblybench/**
+!pyproject.toml
+!README.md
+!constraints.txt
+!bundle/
+!bundle/**
+!robot-assets/
+!robot-assets/**
+!run.sh
+!finalize.sh

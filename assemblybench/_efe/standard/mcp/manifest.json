@@ -1,0 +1,10 @@
+{
+  "manifest": "efe-mcp-manifest/1",
+  "kind": "rcb",
+  "suite": "assemblybench",
+  "task": "assemblybench-standard",
+  "protocol": "eai-standard/3.0",
+  "realtime": false,
+  "tools": ["spec", "observe", "submit", "reset", "kinematics", "finish"],
+  "server_instructions": "The robot service's endpoints as tools (spec, observe, submit, reset, kinematics, finish). Call spec first. Observation files are saved in the workspace's obs directory. Open them using the paths in the tool result. Supply action files using paths within the workspace."
+}

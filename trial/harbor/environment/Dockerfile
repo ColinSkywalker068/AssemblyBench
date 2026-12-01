@@ -1,0 +1,12 @@
+FROM docker.io/library/python:3.12.14-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f
+COPY client-requirements.txt /tmp/client-requirements.txt
+RUN pip install --no-cache-dir -r /tmp/client-requirements.txt
+COPY --from=ghcr.io/mll-lab-nu/efe:standard-files-0.9.0@sha256:2cf5b6f826d698eaa0dcddf1561e6c673ca0ddabac2c3868d823598eb3cb75b6 /rcb_client.py /rcb1.py /opt/tools/
+ENV PYTHONPATH=/opt/tools
+COPY --from=ghcr.io/mll-lab-nu/efe:standard-files-0.9.0@sha256:2cf5b6f826d698eaa0dcddf1561e6c673ca0ddabac2c3868d823598eb3cb75b6 /mcp/server.py /mcp/rcb_tools.py /mcp/schema.py /mcp/workspace.py /opt/tools/efe_mcp/
+COPY --from=ghcr.io/mll-lab-nu/efe:standard-files-0.9.0@sha256:2cf5b6f826d698eaa0dcddf1561e6c673ca0ddabac2c3868d823598eb3cb75b6 /mcp/schema/tools.json /opt/tools/efe_mcp/schema/
+COPY efe_mcp/manifest.json /opt/tools/efe_mcp/manifest.json
+COPY geometry/graph.json /opt/geometry/
+COPY geometry/meshes/piece_*.obj /opt/geometry/meshes/
+RUN mkdir -p /app/output
+WORKDIR /app
